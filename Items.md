@@ -30,6 +30,12 @@ The trash bag allows you to set filters that will automatically void items on pi
 The hefty bag allows you to do the same thing as the trash bag, but with more filter slots,
 
 
+## Pipette
+![Pipette Recipe](https://raw.githubusercontent.com/pauljoda/Assisted-Progression/main/screenshots/pipette_recipe.png)
+
+The pipette can be crafted with any type of glass and two panes. It can hold up to a full bucket of fluid, and will drain and fill fluid handling blocks with right click. Particularly useful for small fluid amounts that need moved around in mods like Tinker's Construct.
+
+
 ## Parashoes
 ![Parashoes Recipe](https://raw.githubusercontent.com/pauljoda/Assisted-Progression/main/screenshots/parashoes_recipe.png)
 
@@ -45,5 +51,5 @@ Climbing gloves allow you to scale vertical surfaces while they are in your inve
 ![Net Recipe](https://raw.githubusercontent.com/pauljoda/Assisted-Progression/main/screenshots/net_recipe.png)
 ![Net Launcher Recipe](https://raw.githubusercontent.com/pauljoda/Assisted-Progression/main/screenshots/net_launcher_recipe.png)
 
-The mob net and mob net launcher are items used to capture and move mobs. Use the launcher to launch a net at a mob, once hit the mob will be trapped in the net. Right click the ground to respawn the exact mob, or right click a spawner frame (see blocks), to create a vanilla spawner of that type. The launcher does require power to operate.
+The mob net and mob net launcher are items used to capture and move mobs. Use the launcher to launch a net at a mob, once hit the mob will be trapped in the net. Right click the ground to respawn the exact mob, or right click a spawner frame (see [spawner frame](https://github.com/pauljoda/Assisted-Progression/wiki/Blocks#spawner-frame)), to create a vanilla spawner of that type. The launcher does require power to operate.
 
